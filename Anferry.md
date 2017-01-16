@@ -1,0 +1,1 @@
+A relative bright spot in Antur, the village of Anferry is prosperous, growing steadily and seemingly untouched by the troubles of the wild. Boats come and go, south to Fasth and north beyond the barony, and many a farm dot the land. A single wooden barge services the crossing.
