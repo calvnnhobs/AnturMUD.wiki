@@ -1,0 +1,1 @@
+Also called Greengate by some locals, this village is the westernmost outpost of the entire kingdom, and as such can be dangerous to even those loyal to the king. Boats occasionally sail back and forth to Centparish, but more importantly, strange and exotic goods come from over the steep hills on their way into the barony.
