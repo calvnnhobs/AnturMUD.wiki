@@ -1,0 +1,1 @@
+This small fishing village is rather unspectacular and drear, forming a line of gray wooden shacks along the waterfront. The rocky terrain of the downs on the peninsula are populated mostly by shepherds and their flocks. The forest road to Fasth is unsafe and the docks in disrepair, so few outsiders travel here now.
