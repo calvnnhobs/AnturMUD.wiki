@@ -1,4 +1,4 @@
-Welcome to the AnturMUD wiki!
+For discussion, visit the [Antur Forums](http://antur.freeforums.net/)
 
 ## The World
 
