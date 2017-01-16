@@ -1,0 +1,1 @@
+More a hunting post than proper town, still a cluster of shops and homes are found by the lake. Wayfarers bring furs for trade down the river and beyond. 
