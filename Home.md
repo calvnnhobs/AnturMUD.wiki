@@ -6,11 +6,11 @@ Welcome to the AnturMUD wiki!
 
 ## Cities/Villages
 
-**[[Fasth]]**
-[[Sayslip]]
-[[Man Cyfarfod]]
-[[Anferry]]
-[[Peltown]]
-[[Centparish]]
-[[Rialto]]
-[[Yasilkap]]
+* **[[Fasth]]**
+* [[Sayslip]]
+* [[Man Cyfarfod]]
+* [[Anferry]]
+* [[Peltown]]
+* [[Centparish]]
+* [[Rialto]]
+* [[Yasilkap]]
