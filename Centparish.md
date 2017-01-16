@@ -1,0 +1,1 @@
+At the confluence of two streams in the western reaches of Antur, the town of Centparish acts as the center of trade for the surrounding lands. The people of this march are hardy, self-reliant and generally unfriendly. Some (incorrectly) see their village as a proper rival of Fasth.
