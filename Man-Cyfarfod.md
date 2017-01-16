@@ -1,0 +1,1 @@
+Often called Man for short, this village is what remains of the once-important city of Kell, the ruins of which lie just south along the river. Now operating as a travelers' stop on the kindgom's Western Road, the odd merchant or band of adventurers may stop here at the village's reknowned inn.
