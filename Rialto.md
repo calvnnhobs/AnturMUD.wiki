@@ -1,0 +1,1 @@
+During the most recent plague, the town of Rialto shut its doors to all outsiders, saving itself from the worst. The people here blame the barony for the plague, and see their village as entirely outside the kingdom's will. Nonetheless trade continues with Centparish and Fasth, and rumors of untold riches in the mountains beckon adventurers from afar.
