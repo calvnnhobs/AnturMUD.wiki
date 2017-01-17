@@ -1,16 +1,16 @@
-For discussion, visit the **[Antur Forums](http://antur.freeforums.net/)**.
+For discussion, visit the '''[http://antur.freeforums.net/ Antur Forums]'''.
 
 __TOC__
 
-h1. The World
+== The World ==
 
-h2. Map
+=== Map ===
 
 [[Barony of Antur]]
 
-h2. Cities/Villages
+=== Cities/Villages ===
 
-* **[[Fasth]]**
+* '''[[Fasth]]''' - mortal starting point
 * [[Sayslip]]
 * [[Man Cyfarfod]]
 * [[Anferry]]
