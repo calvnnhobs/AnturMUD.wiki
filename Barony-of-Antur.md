@@ -1,1 +1,1 @@
-![Barony of Antur](https://cloud.githubusercontent.com/assets/24721293/21997628/32ba236e-dbe5-11e6-9dc6-4a6e84d25a99.jpg)
+![Barony of Antur](https://drive.google.com/open?id=0B_w9cKjs_ORzWWNFc2lvTkVyY2s)
