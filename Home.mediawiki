@@ -2,13 +2,13 @@ For discussion, visit the '''[http://antur.freeforums.net/ Antur Forums]'''.
 
 __TOC__
 
-== The World ==
+= The World =
 
-=== Map ===
+== Map ==
 
 [[Barony of Antur]]
 
-=== Cities/Villages ===
+== Cities/Villages ==
 
 * '''[[Fasth]]''' - mortal starting point
 * [[Sayslip]]
