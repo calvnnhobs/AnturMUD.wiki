@@ -1,4 +1,4 @@
-** Overview **
+**Overview**
 
 * Levels: 1-10 (general low-level)
 * Monsters: troglodytes, giant crabs, giant rats
