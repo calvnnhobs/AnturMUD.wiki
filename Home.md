@@ -1,6 +1,6 @@
 For discussion, visit the **[Antur Forums](http://antur.freeforums.net/)**.
 
-<<toc>>
+<toc>
 
 ## The World
 
