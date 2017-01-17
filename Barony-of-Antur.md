@@ -1,1 +1,1 @@
-![Barony of Antur](https://drive.google.com/open?id=0B_w9cKjs_ORzWWNFc2lvTkVyY2s)
+![Barony of Antur](https://drive.google.com/uc?export=download&id=0B_w9cKjs_ORzbXRab2JsZ3Z6VTQ)
