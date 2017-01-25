@@ -1,0 +1,1 @@
+The River Prif flows from the north beyond the Barony's borders, southwards by Anferry, eventually emptying out into the Firth of Fasth.
